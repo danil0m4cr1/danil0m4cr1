@@ -60,19 +60,11 @@ I'm Danilo Macri, I'm 19 years old, I'm a technician in electroelectronics, and 
 />
 <img 
     align="left" 
-    alt="ReactJS" 
-    title="ReactJS"
+    alt="Vue.js" 
+    title="Vue.js"
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://github.com/devicons/devicon/blob/master/icons/react/react-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="TypeScript" 
-    title="TypeScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg" 
+    src="https://github.com/devicons/devicon/blob/master/icons/vuejs/vuejs-original.svg" 
 />
 <img 
     align="left" 
