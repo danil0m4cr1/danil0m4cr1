@@ -3,7 +3,7 @@
 **`FrontEnd Developer`**
 
 I'm Danilo Macri, I'm 19 years old, I'm a technician in electroelectronics, and I'm currently studying Systems Analysis and Development at SENAI "Roberto Mange." I work on electronic projects and automation systems using technologies such as Python, C++, and Arduino.
-<br>I enjoy developing web applications using technologies such as HTML, CSS, JavaScript, JQuery, ReactJS, VueJS, and NodeJS.
+<br>I enjoy developing web applications using technologies such as HTML, CSS, JavaScript, JQuery, VueJS, NodeJS, Django (Python).
 <br>I also enjoy developing mobile apps, using the Dart language.
 
 ---
@@ -60,8 +60,8 @@ I'm Danilo Macri, I'm 19 years old, I'm a technician in electroelectronics, and 
 />
 <img 
     align="left" 
-    alt="Vue.js" 
-    title="Vue.js"
+    alt="VueJS" 
+    title="VueJS"
     width="30px" 
     style="padding-right: 10px;" 
     src="https://github.com/devicons/devicon/blob/master/icons/vuejs/vuejs-original.svg" 
