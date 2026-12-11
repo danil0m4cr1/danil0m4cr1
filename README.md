@@ -2,9 +2,10 @@
 
 **`FrontEnd Developer`**
 
-I'm Danilo Macri, I'm 20 years old, I'm a technician in electroelectronics, and I'm currently studying Systems Analysis and Development at SENAI "Roberto Mange." I work on electronic projects and automation systems using technologies such as Python, C++, and Arduino.
-<br>I enjoy developing web applications using technologies such as HTML, CSS, JavaScript, JQuery, VueJS, NodeJS, Django (Python).
-<br>I also enjoy developing mobile apps, using the Dart language and Flutter.
+I'm Danilo Macri, a Systems Analysis and Development Technologist with a technical background in Electronics and Automation, as well as Business Administration.
+<br>I have experience with electronic projects and automation systems, working with technologies such as Python, C++, and Arduino.
+<br>I'm interested in software development, particularly Web and Mobile Development. I enjoy building web applications using HTML, CSS, JavaScript, jQuery, Vue.js, Node.js, and Django (Python). I also enjoy mobile app development using Dart and Flutter.
+<br>I'm constantly learning and improving my skills, exploring new technologies, and working on projects to expand my knowledge and experience in software development.
 
 ---
 
